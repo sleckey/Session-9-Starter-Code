@@ -15,11 +15,17 @@
 class CaesarCipher {
   public:
     // Overloaded constructor
-    CaesarCipher(const std::size_t key);
+    explicit CaesarCipher(const std::size_t key);
+
+    // Overloaded constructor
+    explicit CaesarCipher(const std::string& cipherKey);
+
+    // Getter for the key
+    std::size_t getKey() const;
 
   private:
     // Key to use in the Caesar cipher
-    const std::size_t key;
+    std::size_t key;
 };
 
 #endif
