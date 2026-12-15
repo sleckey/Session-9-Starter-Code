@@ -1,6 +1,8 @@
 #ifndef MPAGSCIPHER_CAESARCIPHER_HPP
 #define MPAGSCIPHER_CAESARCIPHER_HPP
 
+#include "CipherMode.hpp"
+
 #include <cstddef>    // std::size_t
 #include <string>
 #include <vector>
@@ -26,7 +28,7 @@ class CaesarCipher {
 
     // Apply the Caesar cipher to the input text
     std::string applyCipher(const std::string& inputText,
-                            const bool encrypt) const;
+                            const CipherMode cipherMode) const;
 
   private:
     // Key to use in the Caesar cipher

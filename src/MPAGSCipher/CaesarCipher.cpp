@@ -76,11 +76,11 @@ std::size_t CaesarCipher::getKey() const
  * The key data member is used as the key.
  *
  * \param inputText The text to encrypt or decrypt
- * \param encrypt Whether to encrypt (true) or decrypt (false) the input text
+ * \param cipherMode Whether to encrypt or decrypt the input text
  * \return The result of applying the cipher to the input text
  */
 std::string CaesarCipher::applyCipher(const std::string& inputText,
-                                      const bool encrypt) const
+                                      const CipherMode cipherMode) const
 {
     // Create the output string
     std::string outputText;
@@ -101,7 +101,7 @@ std::string CaesarCipher::applyCipher(const std::string& inputText,
                 // Apply the appropriate shift (depending on whether we're encrypting
                 // or decrypting) and determine the new character
                 // Can then break out of the loop over the alphabet
-                if (encrypt) {
+                if (cipherMode == CipherMode::Encrypt) {
                     processedChar = alphabet[(i + truncatedKey) % alphabetSize];
                 } else {
                     processedChar = alphabet[(i + alphabetSize - truncatedKey) %

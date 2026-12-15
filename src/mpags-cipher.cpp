@@ -88,8 +88,8 @@ int main(int argc, char* argv[])
     // now handled inside the CaesarCipher constructor
     CaesarCipher cipher{settings.cipherKey};
 
-    // Run the Caesar cipher (using the encrypt/decrypt flag) on the input text
-    std::string outputText{cipher.applyCipher(inputText, settings.encrypt)};
+    // Run the Caesar cipher (using the specified mode) on the input text
+    std::string outputText{cipher.applyCipher(inputText, settings.cipherMode)};
 
     // Output the encrypted/decrypted text to stdout/file
     if (!settings.outputFile.empty()) {
