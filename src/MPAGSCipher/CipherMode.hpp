@@ -10,6 +10,11 @@
  * \enum CipherMode
  * \brief Enumerate the encryption mode of the cipher
  */
-enum class CipherMode { Encrypt, Decrypt };
+enum class CipherMode {
+    /// Encrypt the input text
+    Encrypt,
+    /// Decrypt the input text
+    Decrypt
+};
 
 #endif

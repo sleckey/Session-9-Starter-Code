@@ -22,6 +22,9 @@ add_custom_command(
   # ii  - the sources being documented change
   # iii - any auxillary inputs change
   DEPENDS Doxyfile.in
+          ${PROJECT_SOURCE_DIR}/MPAGSCipher/CaesarCipher.cpp
+          ${PROJECT_SOURCE_DIR}/MPAGSCipher/CaesarCipher.hpp
+          ${PROJECT_SOURCE_DIR}/MPAGSCipher/CipherMode.hpp
           ${PROJECT_SOURCE_DIR}/MPAGSCipher/ProcessCommandLine.cpp
           ${PROJECT_SOURCE_DIR}/MPAGSCipher/ProcessCommandLine.hpp
           ${PROJECT_SOURCE_DIR}/MPAGSCipher/RunCaesarCipher.cpp

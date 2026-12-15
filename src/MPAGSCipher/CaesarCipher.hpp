@@ -31,10 +31,10 @@ class CaesarCipher {
                             const CipherMode cipherMode) const;
 
   private:
-    // Key to use in the Caesar cipher
+    /// Key to use in the Caesar cipher
     std::size_t key;
 
-    // Alphabet container
+    /// Alphabet container
     const std::vector<char> alphabet;
 };
 
