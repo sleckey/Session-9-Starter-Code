@@ -3,6 +3,7 @@
 
 #include <cstddef>    // std::size_t
 #include <string>
+#include <vector>
 
 /**
  * \file CaesarCipher.hpp
@@ -23,9 +24,16 @@ class CaesarCipher {
     // Getter for the key
     std::size_t getKey() const;
 
+    // Apply the Caesar cipher to the input text
+    std::string applyCipher(const std::string& inputText,
+                            const bool encrypt) const;
+
   private:
     // Key to use in the Caesar cipher
     std::size_t key;
+
+    // Alphabet container
+    const std::vector<char> alphabet;
 };
 
 #endif
